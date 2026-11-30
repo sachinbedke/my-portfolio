@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2988 >>
+stream
+BT
+/F1 20 Tf 50 740 Td (SACHIN BEDKE) Tj
+/F2 11 Tf 0 -18 Td (Mobile & Full-Stack Developer | React Native, Next.js, Node.js) Tj
+/F2 9.5 Tf 0 -15 Td (Email: sachinbedke88@gmail.com | Phone: +91-9529981039 | Pune, India) Tj
+0 -13 Td (LinkedIn: linkedin.com/in/sachinbedke | GitHub: github.com/sachinbedke) Tj
+/F1 12 Tf 0 -22 Td (PROFESSIONAL SUMMARY) Tj
+/F2 9 Tf 0 -14 Td (Mobile & Full-Stack Developer with hands-on experience developing production-oriented mobile and web apps.) Tj
+0 -12 Td (Primary expertise in React Native with Expo, React.js, Next.js, TypeScript, Node.js, Express, and MongoDB.) Tj
+0 -12 Td (Passionate about building complete features, integrating REST APIs, and writing maintainable code.) Tj
+/F1 12 Tf 0 -22 Td (TECHNICAL SKILLS) Tj
+/F2 9 Tf 0 -14 Td (Frontend & Mobile: React Native, Expo, React.js, Next.js, TypeScript, JavaScript, Tailwind CSS, NativeWind) Tj
+0 -12 Td (Backend & Database: Node.js, Express.js, MongoDB, Mongoose, REST API Development, Zod) Tj
+0 -12 Td (State Management: Redux Toolkit, RTK Query, TanStack Query, AsyncStorage, MMKV) Tj
+0 -12 Td (Tools & DevOps: Git, GitHub, Android Studio, VS Code, Postman, Firebase) Tj
+/F1 12 Tf 0 -22 Td (PROFESSIONAL EXPERIENCE) Tj
+/F1 10.5 Tf 0 -15 Td (Mobile & Full-Stack Developer - KVT Media  |  June 2025 - Present) Tj
+/F2 8.5 Tf 0 -13 Td (- Building React Native (Expo) mobile applications alongside Next.js web operations dashboards.) Tj
+0 -11 Td (- Developing CRM, inventory, dispatch, and production modules with REST APIs.) Tj
+0 -11 Td (- Maintaining TypeScript types, Zod validation, and role-based access control (RBAC).) Tj
+0 -11 Td (- Migrated data IDs to MongoDB ObjectIds; built in-app AI assistant with chart rendering and export.) Tj
+/F1 10.5 Tf 0 -16 Td (React / React Native Developer Intern - SDLC Corp  |  Nov 2024 - May 2025) Tj
+/F2 8.5 Tf 0 -13 Td (- Developed responsive React Native interfaces and integrated REST APIs.) Tj
+0 -11 Td (- Implemented Redux state management, authentication, CRUD operations, and data persistence.) Tj
+/F1 12 Tf 0 -22 Td (FEATURED PROJECTS) Tj
+/F2 8.5 Tf 0 -13 Td (- Jewelry Repair Management System: Role-based ticket workflow for staff, supervisors, and Karigars.) Tj
+0 -11 Td (- PCP CRM & Operations Mobile App: React Native & Expo app with lead tracking and invoicing.) Tj
+0 -11 Td (- Service Pro CRM Chatbot Builder: Next.js platform for AI bot configuration & PDF knowledge base.) Tj
+0 -11 Td (- Ellora Mobile App: Responsive React Native & Expo app with Firebase backend.) Tj
+0 -11 Td (- Job Portal: Full-stack recruitment application with role-based auth and CRUD operations.) Tj
+/F1 12 Tf 0 -22 Td (EDUCATION & CERTIFICATIONS) Tj
+/F2 8.5 Tf 0 -13 Td (- Master of Computer Applications (MCA) - Savitribai Phule Pune University (2024 - 2026)) Tj
+0 -11 Td (- Bachelor of Computer Science (BCS) - BAM University (October 2021 - June 2024)) Tj
+0 -11 Td (- freeCodeCamp: JavaScript Data Structures and Algorithms  |  SoloLearn: JS, HTML, CSS) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003291 00000 n 
+0000003366 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3436
+%%EOF
